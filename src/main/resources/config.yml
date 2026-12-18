@@ -30,10 +30,6 @@ pvp:
   # Runtime caps: 1,000,000 points and a one-year cooldown.
   points-per-kill: 10
   same-victim-cooldown-seconds: 3600
-metrics:
-  # Disabled until a public bStats project ID is assigned.
-  enabled: false
-  bstats-id: 0
 updates:
   enabled: false
   modrinth-project-id: ''

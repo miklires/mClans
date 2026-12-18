@@ -54,7 +54,7 @@ Permissions: `mclans.use`, `mclans.admin`, `mclans.reload`.
 
 ## Language and configuration
 
-English is selected by default. Set `language: ru_RU` and run `/clan reload` to switch the interface to Russian. Names, tags, invitation expiry, level thresholds, member limits, PvP rewards, home cooldown, allied protection, economy cost and telemetry are documented in the generated `config.yml`.
+English is selected by default. Set `language: ru_RU` and run `/clan reload` to switch the interface to Russian. Names, tags, invitation expiry, level thresholds, member limits, PvP rewards, home cooldown, allied protection, and economy cost are documented in the generated `config.yml`.
 
 ## Storage
 
