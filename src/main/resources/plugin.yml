@@ -1,10 +1,10 @@
 name: mClans
 version: ${version}
 main: io.github.miklires.mclans.MClansPlugin
-api-version: '26.3'
+api-version: '26.4'
 author: miklires
 description: Persistent levelled clans for modern Paper servers
-folia-supported: true
+folia-supported: false
 softdepend: [Vault, mReputation, mBadges, PlaceholderAPI]
 libraries:
   - com.h2database:h2:2.3.232
